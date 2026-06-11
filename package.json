@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "react-router dev --server ./server.ts",
+    "dev": "react-router dev",
     "build": "react-router build",
     "preview": "wrangler pages dev ./build/client",
     "typecheck": "react-router typegen && tsc"
@@ -11,7 +11,6 @@
   "dependencies": {
     "@hono/node-server": "^2.0.4",
     "@react-router/cloudflare": "^7.17.0",
-    "@react-router/serve": "7.16.0",
     "hono": "^4.12.25",
     "isbot": "^5.1.36",
     "react": "^19.2.6",
@@ -20,12 +19,11 @@
   },
   "devDependencies": {
     "@react-router/dev": "7.16.0",
-    "@tailwindcss/vite": "^4.2.2",
     "@types/node": "^22",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "tailwindcss": "^4.2.2",
     "typescript": "^5.9.3",
-    "vite": "^8.0.3"
+    "vite": "^8.0.3",
+    "wrangler": "^4.100.0"
   }
 }
